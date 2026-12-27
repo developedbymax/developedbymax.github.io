@@ -30,7 +30,8 @@ function head(html, m, url) {
   const tail = url === '/404'
     /* a 404 is not a page, so it gets neither a canonical nor an index */
     ? '<meta name="robots" content="noindex">\n</head>'
-    : `<link rel="canonical" href="${esc(canonical)}">\n<meta property="og:url" content="${esc(canonical)}">\n</head>`;
+    : `<link rel="canonical" href="${esc(canonical)}">\n<meta property="og:url" content="${esc(canonical)}">\n`
+      + (m.image ? `<meta property="og:image" content="${esc(SITE + m.image)}">\n` : '') + '</head>';
   return html
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(m.title)}</title>`)
     .replace(/(<meta name="description" content=")[\s\S]*?(">)/, `$1${esc(m.description)}$2`)

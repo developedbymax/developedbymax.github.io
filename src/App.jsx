@@ -21,6 +21,8 @@ import Floehelm from './pages/Floehelm.jsx';
 import FloehelmLegal from './pages/FloehelmLegal.jsx';
 import Sirocco from './pages/Sirocco.jsx';
 import SiroccoLegal from './pages/SiroccoLegal.jsx';
+import VelvetFour from './pages/VelvetFour.jsx';
+import VelvetFourLegal from './pages/VelvetFourLegal.jsx';
 import NotFound from './pages/NotFound.jsx';
 
 import './styles/base.css';
@@ -65,6 +67,8 @@ export default function App() {
         <Route path="/floehelm/privacy" element={<FloehelmLegal />} />
         <Route path="/sirocco" element={<Sirocco />} />
         <Route path="/sirocco/privacy" element={<SiroccoLegal />} />
+        <Route path="/the-velvet-four" element={<VelvetFour />} />
+        <Route path="/the-velvet-four/privacy" element={<VelvetFourLegal />} />
 
         {/* The .html spelling of each game's legal page. Outrush's privacy URL is
             baked into the shipped app and into two store listings, so that one has
@@ -88,6 +92,8 @@ export default function App() {
         <Route path="/leadlight/terms.html" element={<LeadlightLegal focus="terms" />} />
         <Route path="/floehelm/privacy.html" element={<FloehelmLegal />} />
         <Route path="/sirocco/privacy.html" element={<SiroccoLegal />} />
+        <Route path="/the-velvet-four/index.html" element={<VelvetFour />} />
+        <Route path="/the-velvet-four/privacy.html" element={<VelvetFourLegal />} />
 
         <Route path="*" element={<NotFound />} />
       </Routes>

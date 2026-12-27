@@ -201,6 +201,23 @@ export const meta = {
     favicon: '/favicon-leadlight.svg',
   },
 
+  '/the-velvet-four': {
+    title: 'The Velvet Four: Museum Heist — a stealth game for iOS and Android',
+    description:
+      'Grab the ruby, hide under a tablecloth and blame the wind. Four thieves, four grand museums and 34 heists. Coming soon to iPhone, iPad and Android.',
+    themeColor: '#050D12',
+    favicon: '/favicon-the-velvet-four.svg',
+    image: '/the-velvet-four/img/share.jpg',
+  },
+  '/the-velvet-four/privacy': {
+    title: 'Privacy policy — The Velvet Four: Museum Heist',
+    description:
+      'What The Velvet Four: Museum Heist keeps on your device, what Google collects to show ads that are not personalised, and how to reach us.',
+    themeColor: '#050D12',
+    favicon: '/favicon-the-velvet-four.svg',
+    image: '/the-velvet-four/img/share.jpg',
+  },
+
   '/404': {
     title: 'Page not found — developed by max',
     description: 'That page does not exist. The games are all on the front page.',
@@ -248,6 +265,7 @@ export const ALIASES = {
   '/leadlight/terms.html': '/leadlight/terms',
   '/floehelm/privacy.html': '/floehelm/privacy',
   '/sirocco/privacy.html': '/sirocco/privacy',
+  '/the-velvet-four/privacy.html': '/the-velvet-four/privacy',
 };
 
 export const ROUTES = [
@@ -262,4 +280,5 @@ export const ROUTES = [
   '/leadlight', '/leadlight/privacy', '/leadlight/terms',
   '/floehelm', '/floehelm/privacy',
   '/sirocco', '/sirocco/privacy',
+  '/the-velvet-four', '/the-velvet-four/privacy',
 ];

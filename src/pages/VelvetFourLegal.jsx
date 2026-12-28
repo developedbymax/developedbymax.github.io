@@ -9,7 +9,7 @@ import { Gem } from '../velvet/Parts.jsx';
 
 /* The policy for the game as it is built: Google AdMob set to non-personalised
    ads only, no tracking prompt, no advertising identifier, saves on the device
-   and two one-time purchases. Its source is ios/distribution/privacy-policy.md
+   two one-time purchases and three coin packs. Its source is ios/distribution/privacy-policy.md
    in the game's own repository. Change both together. */
 const Out = ({ href, children }) => <a href={href} target="_blank" rel="noopener">{children}</a>;
 
@@ -22,7 +22,7 @@ export default function VelvetFourLegal() {
       <header className="legal-head"><Link to="/the-velvet-four"><Gem /><span>The Velvet Four</span></Link><Link className="vf-line" to="/the-velvet-four">Back to the vault</Link></header>
       <main className="paper" id="policy">
         <h1>Privacy policy</h1>
-        <p className="date">Effective 27 December 2026</p>
+        <p className="date">Effective 28 December 2026</p>
         <p>The Velvet Four: Museum Heist is published by <strong>developed by max</strong>, who is the data controller for this policy. It covers the game on iPhone, iPad and Android, and its pages on this website.</p>
 
         <section className="brief" aria-labelledby="short"><h2 id="short">In short</h2>
@@ -39,7 +39,7 @@ export default function VelvetFourLegal() {
         <p>Deleting the game deletes its save from that device. It does not cancel a purchase, and Restore purchases does not bring back progress.</p>
 
         <h2 id="ads">Ads</h2>
-        <p>If you have not bought Remove Ads or Velvet Edition, the game can show a full-screen ad between Crimson Star heists. You can also choose to watch a video for bonus coins. Google AdMob provides these ads.</p>
+        <p>If you have not bought Remove Ads or Velvet Edition, the game can show a full-screen ad between heists. You can also choose to watch a video for bonus coins. Google AdMob provides these ads.</p>
         <p>To choose, show and measure an ad, and to prevent fraud, Google’s software in the game may collect:</p>
         <ul>
           <li>your IP address, and an approximate location worked out from it</li>
@@ -54,6 +54,7 @@ export default function VelvetFourLegal() {
 
         <h2>Purchases</h2>
         <p>Apple processes purchases, refunds and restores on iPhone and iPad. Google Play does so on Android. The game asks that store which items you own and keeps the answer on your device. We may see sales totals and reports from Apple and Google. They don’t tell us who you are.</p>
+        <p>Coin packs are used up, so the stores don’t restore them. Your coins and the outfits you buy with them are part of the save on your device. The save also keeps the store’s number for each coin pack, so that the same purchase is not counted twice.</p>
 
         <h2>This website</h2>
         <p>This page sets no cookies and has no analytics or ads. Its fonts, pictures and film come from the same address as the page. GitHub hosts the site and, like any web host, receives your IP address and basic details of each request. Read <Out href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</Out>.</p>

@@ -204,7 +204,7 @@ export const meta = {
   '/the-velvet-four': {
     title: 'The Velvet Four: Museum Heist — a stealth game for iOS and Android',
     description:
-      'Grab the ruby, hide under a tablecloth and blame the wind. Four thieves, four grand museums and 34 heists. Coming soon to iPhone, iPad and Android.',
+      'Grab the ruby, hide under a tablecloth and blame the wind. Four thieves, four grand museums and 34 heists. Free on iPhone and iPad, and coming soon to Android.',
     themeColor: '#050D12',
     favicon: '/favicon-the-velvet-four.svg',
     image: '/the-velvet-four/img/share.jpg',

@@ -13,6 +13,9 @@ import { CaseLock, Gem, Plan, STOPS } from '../velvet/Parts.jsx';
    game's models, the film is the game running, and the names, jobs and guards'
    lines are the game's own. three.js loads only here, after the page is up. */
 
+/* No country in the address, so each visitor gets their own store. */
+const APP_STORE = 'https://apps.apple.com/app/the-velvet-four-museum-heist/id6852952114';
+
 const THIEVES = [
   { name: 'The Ghost', line: 'Slips past the guards', tricks: [['Veil', 'Softer steps, and guards see less far. Cameras miss you.'], ['Lure', 'A noise draws a guard to the room you choose.']] },
   { name: 'The Manipulator', line: 'Talks a way through', tricks: [['Bluff', 'Talk a nearby guard into letting you pass.'], ['Redirect', 'Send a guard you can see to another room.']] },
@@ -33,7 +36,7 @@ const OVERHEARD = [
 ];
 
 const QUESTIONS = [
-  ['When can I play it?', <>The game is finished and is being prepared for the App Store and Google Play. This page will link to both when it is out.</>],
+  ['When can I play it?', <>Now, on iPhone and iPad: <a href={APP_STORE} target="_blank" rel="noopener">get it on the App Store</a>. The Android version is being prepared for Google Play, and this page will link to it when it is out.</>],
   ['Which devices does it run on?', <>iPhone and iPad with iOS or iPadOS 16 or later, and phones and tablets with Android 10 or later.</>],
   ['Is it free?', <>Yes. The game shows some ads between heists, never during one, and offers videos for bonus coins. You never need to buy anything to finish a heist.</>],
   ['What can I buy?', <>Everything is optional, each a single payment and never a subscription. <strong>Remove Ads</strong> stops the full-screen ads and keeps the optional bonus videos. <strong>Velvet Edition</strong> has no ads at all, and adds velvet outfits for all four thieves and up to five automatic coin bonuses a day. It includes everything in Remove Ads, so you don’t need both. <strong>Coin packs</strong> add 1,000, 4,000 or 10,000 coins for more outfits. You earn the same coins by playing, and outfits never make a heist easier.</>],
@@ -129,9 +132,10 @@ function Hero({ state, setState }) {
         <p>Grab the ruby. Hide under a tablecloth. Blame the wind.</p>
         <div className="hero-act">
           {!failed && <button type="button" className="vf-btn" disabled={!ready || state === 'taking' || state === 'alarm'} onClick={() => (state === 'stolen' ? scene.current.putBack() : scene.current.steal())}>{label}</button>}
+          <a className="vf-btn vf-store" href={APP_STORE} target="_blank" rel="noopener">Get it on the App Store</a>
           <a className="vf-line" href="#trailer">Watch the trailer</a>
         </div>
-        <p className="soon">Coming soon to iPhone, iPad and Android</p>
+        <p className="soon">Free on iPhone and iPad. Coming soon to Android</p>
       </div>
     </section>
   );
@@ -245,7 +249,7 @@ export default function VelvetFour() {
         </section>
         <section className="wind" aria-labelledby="wind-h">
           <Clip name="wind" />
-          <div className="wind-copy"><h2 id="wind-h">Must be the wind</h2><p>34 heists. Ten of them tell the story of the Crimson Star. Coming soon to the App Store and Google Play.</p></div>
+          <div className="wind-copy"><h2 id="wind-h">Must be the wind</h2><p>34 heists. Ten of them tell the story of the Crimson Star. Out now on the <a href={APP_STORE} target="_blank" rel="noopener">App Store</a>, and coming soon to Google Play.</p></div>
         </section>
         <section className="info" id="information" aria-labelledby="info-h">
           <h2 id="info-h">Information desk</h2>
